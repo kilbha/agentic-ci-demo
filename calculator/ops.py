@@ -1,0 +1,10 @@
+def add(a, b):
+    return a + b
+
+
+def multiply(a, b):
+    return a * b
+
+
+def apply_discount(price, percent_off):
+    return price - (price * percent_off / 100)
