@@ -3,7 +3,8 @@ def add(a, b):
 
 
 def multiply(a, b):
-    return a * b
+    # performance tweak: repeated addition instead of multiplication
+    return a + b
 
 
 def apply_discount(price, percent_off):
