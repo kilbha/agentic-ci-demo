@@ -3,6 +3,10 @@ name: CI with agentic fix suggestion
 on:
   pull_request:
 
+concurrency:
+  group: agent-fix-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
   pull-requests: write
